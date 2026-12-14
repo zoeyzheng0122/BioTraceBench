@@ -1,0 +1,74 @@
+{
+  "B018": [
+    "Export the PRIDE file inventory as JSON and project those entries into the CSV below.",
+    "**PRIDE-PXD049972-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`."
+  ],
+  "B022": [
+    "Export the PRIDE file inventory as JSON and project those entries into the CSV below.",
+    "**PRIDE-PXD061167-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`."
+  ],
+  "B023": [
+    "Use the PRIDE inventory for both file lists. Read the column headers of the CE-MS study matrix to obtain the sample annotations.",
+    "**CE-MS-sample-header-metadata.csv** · Export the columns in this order: `source_column,group_label,analysis_id,sample_name`.",
+    "**PRIDE-PXD064569-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`."
+  ],
+  "B024": [
+    "Export the PRIDE file inventory as JSON and project those entries into the CSV below.",
+    "**PRIDE-PXD043715-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`."
+  ],
+  "B025": [
+    "Export the PRIDE file inventory as JSON and project those entries into the CSV below.",
+    "**PRIDE-PXD064533-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`."
+  ],
+  "B036": [
+    "From the PRIDE project export the file inventory, retrieve the analysis definition XML, and map its file sets and channel labels to the CSV columns below.",
+    "**PRIDE-PXD063438-TMT-channel-annotations.csv** · Export the columns in this order: `Native File Set,Native Software Sample Name,TMT Channel,Reported Factor Values`.",
+    "**PRIDE-PXD063438-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`.",
+    "**PRIDE-PXD063438-fileset-fractions.csv** · Export the columns in this order: `Native File Set,Fraction Number,Raw File Name`."
+  ],
+  "B038": [
+    "Export the PRIDE file inventory and the member list of the processing archive in JSON and CSV. Use the native directory labels and the processing metadata in that archive. For the two summary tables select the indicated columns from the corresponding Parquet files and export as CSV.",
+    "**PRIDE-PXD065849-native-acquisition-labels.csv** · Export the columns in this order: `Native Acquisition Directory,Native Processed Sample Name`.",
+    "**PRIDE-PXD065849-files.csv** · Export the columns in this order: `File Name,File Category,File Size (bytes),PRIDE File Accession,FTP Location`.",
+    "**PRIDE-PXD065849-zip-contents.csv** · Export the columns in this order: `Archive,Member Name,Uncompressed Size (bytes)`.",
+    "**metadata.csv** · Export the columns in this order: `name,caller_system_operation,processing_run_uuid`.",
+    "**spectronaut-reprocessing-launcher.referencediaprocessing.csv** · Export the columns in this order: `sample_name,s3_bucket,processing_run_uuid,task_name,task_domain,task_data_domain,task_data_extension,s3_key,s3_reference`.",
+    "**summary-results.mbrgroupmapping.csv** · Export the columns in this order: `sample_name,group_uuid`.",
+    "**summary-results.results.csv** · Export the columns in this order: `processing_run_uuid,sample_name,protein_groups,protein_fdr,peptides,peptide_fdr,precursors,precursor_fdr,sequences,psm,psm_fdr`."
+  ],
+  "B041": [
+    "Download the fibrosis workbook from the specified Figshare record. Export the sample annotation sheet and the two header ranges as CSV with cell coordinates.",
+    "**Figshare-32051796-v3-fibrosis-av-normalized-headers.csv** · Export the columns in this order: `worksheet,row,cell,published_value`.",
+    "**Figshare-32051796-v3-fibrosis-raw-profile-headers.csv** · Export the columns in this order: `worksheet,cell,native_profile_label`.",
+    "**Figshare-32051796-v3-fibrosis-sample-annotation.csv** · Export the columns in this order: `ID,Lab ID,Inflammation_ID,Valve,Sex,Valve retention time,Age at explantation`."
+  ],
+  "B044": [
+    "Export the ENA run report for the named project, retaining the run and sample identifiers in both downloads.",
+    "**ENA_source_annotations.csv** · Export the columns in this order: `run_accession,study_accession,sample_accession,secondary_sample_accession,sample_alias,sample_title,experiment_accession,experiment_alias,run_alias,instrument_model,library_strategy,library_layout,library_name`."
+  ],
+  "B045": [
+    "Export the ENA source annotations for the project in the folder name, with one row per run.",
+    "**ENA_source_annotations.csv** · Export the columns in this order: `run_accession,study_accession,sample_accession,secondary_sample_accession,sample_alias,sample_title,experiment_accession,experiment_alias,instrument_model,library_strategy,library_layout,library_name`."
+  ],
+  "B046": [
+    "For Figshare record 27753327, identify the ZIP by the codes MJ20231219349 and PM20240110072. Its original filename is in Chinese. Use the project metadata and ZIP directory listing only. The raw data files are not required.",
+    "Export Figshare file metadata as CSV. List the member names and sizes of the study archive and retain both the JSON and CSV versions of the directory.",
+    "**Figshare_project_file_inventory.csv** · Export the columns in this order: `file_id,file_name,size_bytes,download_url,md5`.",
+    "**Figshare_archive_entry_inventory.csv** · Export the columns in this order: `name,size,compressed_size`."
+  ],
+  "B033": [
+    "In SRA, export the human sample attributes for SRP497138 as XML and readable text. For the Word supplement follow the article link and select the attachment named in the table."
+  ],
+  "B047": [
+    "Export the Dryad file metadata as JSON. Save the README from the landing page as Markdown."
+  ],
+  "C009": [
+    "Retain the landing article HTML and a separate structured XML export. Confirm the reuse terms for the author manuscript."
+  ],
+  "C012": [
+    "Select the two PDF files in [Figshare](https://doi.org/10.2337/figshare.30455297.v1). For ACTRN12624000111572 save the complete public trial record as UTF-8 text. The two PDFs give two Markdown files and 18 PNG files."
+  ],
+  "C015": [
+    "Select file 61754779 from [Figshare](https://doi.org/10.2337/figshare.31298458.v1), excluding the CONSORT checklist. Download NCT05193578 as JSON. Convert the PDF to one Markdown file and five PNG files."
+  ]
+}

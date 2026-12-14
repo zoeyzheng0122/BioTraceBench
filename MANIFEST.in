@@ -1,0 +1,6 @@
+include README.md CONTRIBUTING.md THIRD_PARTY.md LICENSE CITATION.cff
+recursive-include scripts *.py *.json *.txt
+recursive-include tests *.py *.json *.md
+recursive-include docs *.md *.png
+recursive-include data *.csv *.md *.json *.txt *.xml
+recursive-include reference *.json *.md *.csv

@@ -1,0 +1,140 @@
+case,evidence_id,input_file,location,source_url,access_check
+B004,e3e304b518eb6d248cbf5,sources/article.xml,XML element 504,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12768481/fullTextXML,"source listed, live access untested"
+B004,e6cfdccead51eabad4350,sources/article.xml,XML element 314,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12768481/fullTextXML,"source listed, live access untested"
+B004,e965d1cbe53a14e20e015,sources/article.xml,XML element 2208,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12768481/fullTextXML,"source listed, live access untested"
+B004,ee8c1a3c295dbf5717cfe,sources/article.xml,XML element 321,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12768481/fullTextXML,"source listed, live access untested"
+B005,e472a9aca3e0e5e50d8fa,sources/article.xml,XML element 516,https://pmc-oa-opendata.s3.amazonaws.com/PMC12753640.1/PMC12753640.1.xml,"source listed, live access untested"
+B005,e7c812021c1890bff8133,sources/article.xml,XML element 500,https://pmc-oa-opendata.s3.amazonaws.com/PMC12753640.1/PMC12753640.1.xml,"source listed, live access untested"
+B005,ec983937d784595a4267a,sources/article.xml,XML element 425,https://pmc-oa-opendata.s3.amazonaws.com/PMC12753640.1/PMC12753640.1.xml,"source listed, live access untested"
+B016,e039cc0e6caf3d6fff5d2,sources/article.xml,XML element 928,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12957337/fullTextXML,"source listed, live access untested"
+B016,e13c2ff7c8ad445fe0855,sources/article.xml,"XML element 404, 922, 925, 928, 931",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12957337/fullTextXML,"source listed, live access untested"
+B016,e2eb0277d5fbfce47955a,figures/42003_2026_9583_Fig2_HTML.jpg,"Figure 2A, day 7 control",https://pmc-oa-opendata.s3.amazonaws.com/PMC12957337.1/42003_2026_9583_Fig2_HTML.jpg,"source listed, live access untested"
+B016,e4faf20e607e9e6da46a8,sources/article.xml,XML element 884,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12957337/fullTextXML,"source listed, live access untested"
+B016,ebe0144d5b0aefdb7f851,sources/article.xml,"XML element 404, 922, 928, 931",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12957337/fullTextXML,"source listed, live access untested"
+B016,ec552b24d96d847cc8aed,sources/article.xml,XML element 404,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12957337/fullTextXML,"source listed, live access untested"
+B016,ec73b395609009147752d,sources/article.xml,XML element 1056,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12957337/fullTextXML,"source listed, live access untested"
+B016,ee52d32e8a173725ea487,records/Figshare-m9.figshare.31042333-record.json,JSON pointer /doi,https://api.figshare.com/v2/articles/31042333,"source listed, live access untested"
+B016,ef5b7c9a7e47635954c1c,figures/42003_2026_9583_Fig2_HTML.jpg,"Figure 2A, day 7 control",https://pmc-oa-opendata.s3.amazonaws.com/PMC12957337.1/42003_2026_9583_Fig2_HTML.jpg,"source listed, live access untested"
+B018,e091a64e6b14b89f3e047,records/PRIDE-PXD049972-files.csv,"Line 21, 23, 25",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e0fc7237a4ab6cc44173f,records/PRIDE-PXD049972-files.csv,"Line 33, 35, 37",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e25d468d54ada7566c3d0,records/PRIDE-PXD049972-files.csv,"Line 63, 65, 67",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e3d97dec463144c9049b2,sources/article.xml,XML element 880,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,e3dfeb96c307cc1eb2167,records/PRIDE-PXD049972-files.csv,"Line 69, 71, 73",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e4004986519c85066dc63,sources/article.xml,XML element 844,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,e405c2794d67589fa7112,records/PRIDE-PXD049972-files.csv,"Line 39, 41, 43",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e6a49ff9880b1ce6c094f,records/PRIDE-PXD049972-files.csv,"Line 45, 47, 49",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e6f636de40a1bf4b09c93,records/PRIDE-PXD049972-files.csv,"Line 75, 77, 79",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e8cbc4e17c9191f9cb18c,sources/article.xml,XML element 888,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,e8cf7279afd6c8de2271c,records/PRIDE-PXD049972-files.csv,"Line 81, 83, 85",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,e92055abdb19024c950ce,sources/article.xml,XML element 817,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,e950265d850830da0498e,records/PRIDE-PXD049972-files.csv,"Line 51, 53, 55",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,ebb0852be77f75f462cdd,sources/article.xml,XML element 837,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,ec748f1277d22675079ec,sources/article.xml,"XML element 161, 817, 837, 844, 862, 877, 880, 888, 894, 976",https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,ec8bd44f0e1c8b693c8c9,records/PRIDE-PXD049972-files.csv,"Line 3, 5, 7",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,ec9acf0b082182df78159,records/PRIDE-PXD049972-files.csv,"Line 15, 17, 19",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,edcb58a8a26cd75e0f987,records/PRIDE-PXD049972-files.csv,"Line 57, 59, 61",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,ee59517defea2ce8df9d2,sources/article.xml,XML element 976,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,ee86a9a3403d970e4530d,sources/article.xml,XML element 894,https://pmc-oa-opendata.s3.amazonaws.com/PMC11339069.1/PMC11339069.1.xml,"source listed, live access untested"
+B018,ef8516f48ed5f4c247620,records/PRIDE-PXD049972-files.csv,"Line 9, 11, 13",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B018,efd575b299ff2737d41bf,records/PRIDE-PXD049972-files.csv,"Line 27, 29, 31",https://www.ebi.ac.uk/pride/archive/projects/PXD049972,manual access
+B022,e2435a78194059c7c8f4a,sources/article.xml,XML element 561,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643503/fullTextXML,manual access
+B022,e2742847a6ad63a6e4ede,records/PRIDE-PXD061167-files.csv,Line 4,https://www.ebi.ac.uk/pride/archive/projects/PXD061167,manual access
+B022,e3c61679065db948d1788,sources/article.xml,XML element 400,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643503/fullTextXML,manual access
+B022,e3eeb67b36d30bcb15020,records/PRIDE-PXD061167-files.csv,Line 3,https://www.ebi.ac.uk/pride/archive/projects/PXD061167,manual access
+B022,e528490cb381a3f338cad,sources/article.xml,"XML element 346, 546, 561, 564, 694, 699, 727",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643503/fullTextXML,manual access
+B022,e582273d0108554b68f76,records/PRIDE-PXD061167-files.csv,Line 2,https://www.ebi.ac.uk/pride/archive/projects/PXD061167,manual access
+B022,e701d9f30ae7b2f476ceb,sources/article.xml,XML element 546,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643503/fullTextXML,manual access
+B022,e850506e9a7c0e0c8b445,records/PRIDE-PXD061167-files.csv,Line 6,https://www.ebi.ac.uk/pride/archive/projects/PXD061167,manual access
+B022,e92932d9735fa0c0d4c14,sources/article.xml,XML element 564,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643503/fullTextXML,manual access
+B022,e988ce0ff419f2e05706a,records/PRIDE-PXD061167-files.csv,Line 5,https://www.ebi.ac.uk/pride/archive/projects/PXD061167,manual access
+B022,ed82d7aa8c95bb0de7b0a,sources/article.xml,XML element 346,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12643503/fullTextXML,manual access
+B030,e53360f8ff35dd7549a0a,sources/article.xml,XML element 901,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13542091/fullTextXML,manual access
+B030,e7c543f292fecad42991c,sources/article.xml,XML element 813,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13542091/fullTextXML,manual access
+B030,e9bc9ebedb46194475544,sources/article.xml,XML element 407,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13542091/fullTextXML,manual access
+B030,e9dd25998ca5f7b6c7ebe,records/Figshare-m9.figshare.31968258-record.txt,"Line 13, 196, 214",https://api.figshare.com/v2/articles/31968258,"source listed, live access untested"
+B030,eee79d678ebb8dcf3a93f,sources/article.xml,XML element 538,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13542091/fullTextXML,manual access
+B038,e01464b884298bf5946c5,sources/article.xml,XML element 517,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13470357/fullTextXML,"source listed, live access untested"
+B038,e0497a2a37ea622a9114d,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 4",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e05a38144a9643c02c265,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 6",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e09bcbbd5720c18ea2ba1,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 20",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e1a8504c00eecd1a31492,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 11",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e2e988db7932ed608c58a,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 9",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e3c79a0e702422a7a1405,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 22",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e400e60beaa7a05f13f25,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 23",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e41a5cd79436143d6028a,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 14",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e4fa905bc7e4792a14298,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 5",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e53bf7de43d42c8bba859,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 21",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e63155e12472707d49f2b,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 13",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e6d8a2c5ab123f5c848a6,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 24",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e72df330b288e2251ccbb,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 7",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e7fc74a17a8d56fad182d,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 18",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e8be014aab7934755e506,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 2",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,e9a33ef797eefe9fd612d,sources/article.xml,XML element 454,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13470357/fullTextXML,"source listed, live access untested"
+B038,ea1799ee787bd173da5cf,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 17",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ea7f8e5ed72c95ee96d49,sources/article.xml,XML element 303,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13470357/fullTextXML,"source listed, live access untested"
+B038,ebd5e6ac4df6eb8f3696c,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 15",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ec1f57d941c99d70c701f,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 3",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ec669f4de3eda1b6abd1a,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 16",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ed10160259eb6edb59b34,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 19",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ed9477a0942aae42a48e1,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 10",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ee438dac9673053459a8f,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 25",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ef0adac397697836d0828,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 12",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B038,ef82e1b13858e012e8d04,records/PRIDE-PXD065849-native-acquisition-labels.csv,"Line 1, 8",https://www.ebi.ac.uk/pride/archive/projects/PXD065849,manual access
+B047,ebd5e177f5f4b507e37f6,records/Dryad-xksn02vw6/README.md,"Line 69, 73, 75",https://doi.org/10.5061/dryad.xksn02vw6,manual access
+B047,ebdef16b6444e4f8bbb8f,supplements/ADMA-38-e20717-s001__refine/content.md,"Line 32, 33, 34, 99, 100, 101, 102, 132, 133, 134, 135",https://pmc-oa-opendata.s3.amazonaws.com/PMC12983442.1/ADMA-38-e20717-s001.pdf,"source listed, live access untested"
+B047,edd8a896280fea91fc16d,sources/article.xml,XML element 438,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12983442/fullTextXML,manual access
+C003,e727ef3e214cb56d1280a,sources/article.xml,XML element 704,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334029/fullTextXML,"source listed, live access untested"
+C003,e98c76d344c0b983886e4,figures/41392_2026_2818_Fig3_HTML.jpg,Figure 3,https://pmc-oa-opendata.s3.amazonaws.com/PMC13334029.1/41392_2026_2818_Fig3_HTML.jpg,"source listed, live access untested"
+C003,ecfc2d70d03c5e17f7c6d,sources/article.xml,XML element 711,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13334029/fullTextXML,"source listed, live access untested"
+C009,e086cd320b96fcc59a912,sources/article.converted.xml,"XML element 819, 1026, 1100, 1130",https://pmc.ncbi.nlm.nih.gov/articles/PMC12044543/,manual access
+C009,e48af93ef2e3737c91827,supplements/41591_2024_3266_MOESM1_ESM__refine/page-0007-region-01.png,"Supplementary Figure 2, page 7",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C009,e5446cf4e674059aa3182,sources/article.converted.xml,"XML element 819, 986, 1006, 1026, 1120, 1130",https://pmc.ncbi.nlm.nih.gov/articles/PMC12044543/,manual access
+C009,e6d233060ba457eb9122c,supplements/41591_2024_3266_MOESM1_ESM__refine/content.md,"Line 58, 73, 74, 75, 76, 102, 104",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C009,e9ad5797526495fb9c536,supplements/41591_2024_3266_MOESM1_ESM__refine/page-0007-region-01.png,"Supplementary Figure 2, page 7",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C009,edcb41449857946b13de8,supplements/41591_2024_3266_MOESM1_ESM__refine/page-0007-region-01.png,"Supplementary Figure 2, page 7",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C009,eef1d0d52f10e3df8a4e1,supplements/41591_2024_3266_MOESM1_ESM__refine/page-0007-region-01.png,"Supplementary Figure 2, page 7",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C009,ef15be4bf54b5656aa818,sources/article.converted.xml,"XML element 819, 869, 959, 986, 1006, 1118, 1120, 1130, 1145",https://pmc.ncbi.nlm.nih.gov/articles/PMC12044543/,manual access
+C009,efe875778da2c56e6efb8,supplements/41591_2024_3266_MOESM1_ESM__refine/page-0007-region-01.png,"Supplementary Figure 2, page 7",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C009,eff5332a0da59438eb200,supplements/41591_2024_3266_MOESM1_ESM__refine/page-0007-region-01.png,"Supplementary Figure 2, page 7",https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs41591-024-03266-2/MediaObjects/41591_2024_3266_MOESM1_ESM.pdf,"source listed, live access untested"
+C011,e019b453e12bae854df84,sources/article.xml,XML element 395,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,e19f454780471a453957c,sources/article.xml,XML element 184,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,e29ec00067cb0fcdbbcff,sources/article.xml,XML element 192,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,e3367d38b45898e61d17d,sources/article.xml,XML element 175,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,eb357838e0b3f34769b5b,sources/article.xml,XML element 416,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,eb3a12a7c473761afd3b5,sources/article.xml,XML element 279,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,eeacfa89cf6820457eb22,sources/article.xml,XML element 201,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C011,ef1ecdbb55c9df782b41f,sources/article.xml,XML element 187,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12569480/fullTextXML,"source listed, live access untested"
+C019,e288f535a278207ee7a73,sources/article.xml,XML element 950,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,e2eaf3b0a576d52914e4d,sources/article.xml,XML element 926,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,e2f2474ee411ae07a16b1,figures/41591_2026_4504_Fig1_HTML.jpg,"Figure 1, randomization and final MRI counts",https://pmc-oa-opendata.s3.amazonaws.com/PMC13472951.1/41591_2026_4504_Fig1_HTML.jpg,"source listed, live access untested"
+C019,e5377734614730389a857,sources/article.xml,XML element 938,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,e6b4daadbae3348320a75,sources/article.xml,XML element 272,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,e78334ea89d46cfdc4dc6,sources/article.xml,XML element 931,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,ea1e6bca3066ae6117454,sources/article.xml,XML element 919,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,ea6650604459fdaf49eea,sources/article.xml,XML element 941,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,ee2529cba1af0913f730c,supplements/41591_2026_4504_MOESM1_ESM__refine/content.md,Line 14,https://pmc-oa-opendata.s3.amazonaws.com/PMC13472951.1/41591_2026_4504_MOESM1_ESM.pdf?md5=fd6fcd8f37a7749b47b6236603b1cd88,"source listed, live access untested"
+C019,eedbdbb3bb0bd837d2eca,sources/article.xml,XML element 667,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C019,efe55e9f8821bca61759e,sources/article.xml,XML element 965,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13472951/fullTextXML,"source listed, live access untested"
+C027,e75c53520e9677d186e59,sources/article.xml,XML element 469,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13116040/fullTextXML,manual access
+C027,e889b4119a7af374be351,supplements/ACR-78-609-s001__refine/content.md,"Line 11, 13, 15, 17",https://pmc-oa-opendata.s3.amazonaws.com/PMC13116040.1/ACR-78-609-s001.docx,"source listed, live access untested"
+C027,eb7056d0508a87bbcf5d8,sources/article.xml,XML element 1064,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13116040/fullTextXML,manual access
+C027,edd2a75106b8df8cc9c98,sources/article.xml,XML element 478,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13116040/fullTextXML,manual access
+C032,e16ad0617be48ec6015e8,sources/article.xml,XML element 499,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13395713/fullTextXML,manual access
+C032,e3df508dc838c6c7a22ca,sources/article.xml,XML element 351,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13395713/fullTextXML,manual access
+C032,e6baa97ebbeb8a2d04416,sources/article.xml,XML element 362,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13395713/fullTextXML,manual access
+C034,e3f47e861cee6ff6027ef,supplements/ART-78-809-s005__refine/page-0018-region-01.png,"Supplement, page 18",https://pmc-oa-opendata.s3.amazonaws.com/PMC13032181.2/ART-78-809-s005.pdf,"source listed, live access untested"
+C034,e6a986f7bf256b176b849,supplements/ART-78-809-s005__refine/content.md,"Line 114, 116, 294, 295",https://pmc-oa-opendata.s3.amazonaws.com/PMC13032181.2/ART-78-809-s005.pdf,"source listed, live access untested"
+C035,e21ef20ed07639ee19f2c,figures/41927_2026_638_Fig2_HTML.jpg,"Figure 2, week 24 participant flow",https://pmc-oa-opendata.s3.amazonaws.com/PMC13154524.1/41927_2026_638_Fig2_HTML.jpg,"source listed, live access untested"
+C035,e461c52a7ea239b9e9f8f,sources/article.xml,"XML element 107, 224, 227, 836",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13154524/fullTextXML,"source listed, live access untested"
+C035,e73435bb4786dc35570ba,figures/41927_2026_638_Fig2_HTML.jpg,"Figure 2, week 24 participant flow",https://pmc-oa-opendata.s3.amazonaws.com/PMC13154524.1/41927_2026_638_Fig2_HTML.jpg,"source listed, live access untested"
+C037,e2107c173b71b6b9b3b0c,sources/article.xml,XML element 353,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,e28b253fe8e4c2fcbcb53,sources/article.xml,XML element 505,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,e360ceb3d37d17d6ffaa8,sources/article.xml,XML element 359,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,e3cc4285a32a2b7a2e776,sources/article.xml,XML element 466,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,e43c0644d4445c4aa020f,sources/article.xml,XML element 326,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,e717ef4ea43ed26c56ff5,sources/article.xml,XML element 514,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,e777c0ee02a9d09ee34aa,sources/article.xml,XML element 367,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,ed5e9349693d9b0422f49,sources/article.xml,XML element 186,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C037,ee5389e6870ed7e95aad5,sources/article.xml,XML element 495,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13599780/fullTextXML,manual access
+C049,eb5658d90e5f2e6daa7c2,sources/article.xml,"XML element 205, 209, 213, 225, 236",https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12856122/fullTextXML,"source listed, live access untested"
+C049,ecf60f562bd707e70c4fe,records/Registry-ACTRN12622001218785.txt,"Line 94, 113, 248, 253, 255, 259",https://www.anzctr.org.au/Trial/Registration/TrialReview.aspx?ACTRN=12622001218785,"source listed, live access untested"

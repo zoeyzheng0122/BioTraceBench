@@ -1,0 +1,4 @@
+﻿case,domain,doi,required,role,supply,source_url,access_check,source_path,action,how,selection,target_path,format
+C020,clinical,10.1111/dom.70525,yes,main,user,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12992154/fullTextXML,"source listed, live access untested",sources/article.xml,file,Save the full JATS XML. Check the DOI and article body.,,sources/article.xml,XML
+C020,clinical,10.1111/dom.70525,yes,related_report,user,https://clinicaltrials.gov/api/v2/studies/NCT05205928,"source listed, live access untested",records/ClinicalTrials-NCT05205928.json,file,Export the indicated record or selected fields in the target format.,,records/ClinicalTrials-NCT05205928.json,JSON
+C020,clinical,10.1111/dom.70525,yes,asset,user,https://pmc-oa-opendata.s3.amazonaws.com/PMC12992154.1/DOM-28-3445-g001.jpg,"source listed, live access untested",figures/DOM-28-3445-g001.jpg,file,Save the named file.,"frame=0, tile_index=[0, 0]",figures/DOM-28-3445-g001.jpg,JPG
